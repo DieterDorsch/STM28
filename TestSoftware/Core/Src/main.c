@@ -149,7 +149,14 @@ int main(void)
   /* USER CODE BEGIN 2 */
   HAL_GPIO_WritePin(LEDrot_GPIO_Port, LEDrot_Pin, GPIO_PIN_SET); // Aus
   TestAnzahl = sizeof(Tests)/sizeof(Tests[0]);
-  
+  // Test alle Pins High
+      for (int n= 0;n<TestAnzahl;n++){
+      if (HAL_GPIO_ReadPin(Tests[n].Port,Tests[n].Pin) != GPIO_PIN_SET){
+      HAL_GPIO_WritePin(LEDrot_GPIO_Port, LEDrot_Pin, GPIO_PIN_RESET); // Ein
+      HAL_Delay(5000);    
+      }; 
+    }
+
   /* USER CODE END 2 */
 
   /* Infinite loop */
