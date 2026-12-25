@@ -1,0 +1,9 @@
+Removed Pin From Net: NetName=PB0 Pin=P1-1
+Removed Pin From Net: NetName=PA8 Pin=P1-2
+Removed Pin From Net: NetName=PA8 Pin=P2-13
+Added Pin To Net: NetName=PA8 Pin=P1-1
+Added Pin To Net: NetName=PB0 Pin=P1-2
+Added Pin To Net: NetName=LEDr Pin=P2-13
+Added Pin To Net: NetName=LEDr Pin=R1-2
+Added Pin To Net: NetName=LEDr Pin=T1-2
+Added Net: Name=LEDr

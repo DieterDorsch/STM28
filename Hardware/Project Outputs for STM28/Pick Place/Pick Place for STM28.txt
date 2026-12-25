@@ -1,0 +1,28 @@
+Altium Designer Pick and Place Locations
+C:\Nautibus\HSbus\STM28\Project Outputs for STM28\Pick Place\Pick Place for STM28.txt
+
+========================================================================================================================
+File Design Information:
+
+Date:       24.12.26
+Time:       10:10
+Revision:   Not in VersionControl
+Variant:    No variations
+Units used: mil
+
+Designator Comment              Layer       Footprint    Center-X(mil) Center-Y(mil) Rotation Description                            
+T1         "T BC807"            BottomLayer SO-G3        1055.118      433.071       180      "PNP SMD Transistor"                   
+R4         220r                 BottomLayer C3216-1206   1188.976      307.086       270      "SMD-Widerstand 0,25W 1%"              
+ST1        SL2_4S               BottomLayer S4BPHKSLFSN  149.606       338.582       90       "Gove-Serial ligend"                   
+R3         10k                  BottomLayer C3216-1206   1251.970      141.732       180      "SMD-Widerstand 0,25W 1%"              
+R2         4k7                  BottomLayer C3216-1206   1251.968      472.442       180      "SMD-Widerstand 0,25W 1%"              
+R1         470r                 BottomLayer C3216-1206   7.872         94.488        0        "SMD-Widerstand 0,25W 1%"              
+P1         "IC-Pinleiste 14pol" BottomLayer SL2.54-IC-14 650.000       0.000         0        "Stiftleiste 2.54 , 1-Reihe 14-IC Pin" 
+P2         "IC-Pinleiste 14pol" BottomLayer SL2.54-IC-14 650.000       600.000       180      "Stiftleiste 2.54 , 1-Reihe 14-IC Pin" 
+LED1       rot                  TopLayer    PLCC2        -7.874        338.582       270      "SMD-LED rot"                          
+L1         600R                 BottomLayer C3216-1206   259.842       385.826       270      "Ferit SMD 600R"                       
+IC1        STM32G441KBT         BottomLayer LQFP32       653.543       314.961       135      "STM32 ARM M4 CPU 32 Pin"              
+C4         100NF                BottomLayer C3216-1206   362.206       385.826       90       "SMD Kondensator 50V"                  
+C3         100NF                BottomLayer C3216-1206   314.960       228.346       360      "SMD Kondensator 50V"                  
+C2         100NF                BottomLayer C3216-1206   1307.086      307.086       270      "SMD Kondensator 50V"                  
+C1         100NF                BottomLayer C3216-1206   1055.118      236.220       90       "SMD Kondensator 50V"                  

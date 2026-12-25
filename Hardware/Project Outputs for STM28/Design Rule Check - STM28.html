@@ -1,0 +1,432 @@
+<html>
+<head>
+<META http-equiv="Content-Type" content="text/html">
+<style type="text/css">
+		h1, h2, h3, h4, h5, h6 {
+			font-family : segoe ui;
+			color : black;
+			background-color : #EDE7D9;
+			padding: 0.3em;
+		}
+
+		h1 {
+			font-size: 1.2em;
+		}		
+
+		h2 {
+			font-size: 1.2em;
+		}
+
+		body {
+			font-family : segoe ui;
+		}
+
+		td, th {
+			padding: 0.5em;
+			text-align : left;
+			width: 10em;
+		}
+		th {
+			background-color : #EEEEEE;
+
+		}
+		th.column1, td.column1 {
+			text-align: left;
+			width : auto;
+		}
+		table {
+			width : 100%;
+			font-size: 0.9em;
+		}
+
+		.DRC_summary_header {
+			padding-bottom : 0.1em;
+			border : 0px solid black;
+			width: 100%;
+			align: left;
+		}
+
+		.DRC_summary_header_col1,
+		.DRC_summary_header_col2, 
+		.DRC_summary_header_col3 {
+			color : black;
+			font-size:100%;
+			padding : 0em;
+			padding-top : 0.2em;
+			padding-bottom 0.2em;
+			border : 0px solid black;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.DRC_summary_header_col1 {
+			font-weight: bold;
+			width: 8em;
+		}
+
+		.DRC_summary_header_col2 {
+			width: 0.1em;
+		
+		}
+
+		.DRC_summary_header_col3 {
+			width : auto;
+		}
+
+		.header_holder {
+		    Width = 100%;
+		    border = 0px solid green;
+		    padding = 0;
+		}
+
+
+		.front_matter, .front_matter_column1, .front_matter_column2, .front_matter_column3
+		{
+			left : 0;
+			top : 0;
+			padding: 0em;
+			padding-top : 0.1em;
+			border : 0px solid black;
+			width : 100%;
+			vertical-align: top;
+			text-align: left;
+		}
+
+		.front_matter_column1 {
+			width : 8em;
+			font-weight: bold;
+		}
+
+		.front_matter_column2 {
+			width: 0.1em;
+		}
+
+		.front_matter_column3 {
+			width : auto;
+		}
+
+		.total_column1, .total_column {
+			font-weight : bold;
+		}
+		.total_column1 {
+			text-align : left;
+		}
+		.warning, .error {
+			color : red;
+			font-weight : bold;
+		}
+		tr.onmouseout_odd {
+			background-color : #white;
+		}
+		tr.onmouseout_even { 
+			background-color : #FAFAFA;
+		}
+		tr.onmouseover_odd, tr.onmouseover_even { 
+			background-color : #EEEEEE;
+		} 
+		a:link, a:visited, .q a:link,.q a:active,.q {
+			color: #21489e; 
+		}
+		a:link.callback, a:visited.callback { 
+			color: #21489e;
+		}
+		a:link.customize, a:visited.customize {
+			color: #C0C0C0;
+			position: absolute; 
+			right: 10px;
+		}	
+		p.contents_level1 {
+			font-weight : bold;
+			font-size : 110%;
+			margin : 0.5em;
+		}
+		p.contents_level2 {
+			position : relative;
+			left : 20px;
+			margin : 0.5em;
+		}
+	</style><script type="text/javascript">
+		function coordToMils(coord) {
+			var number = coord / 10000;
+			
+			if (number != number.toFixed(3))
+				number = number.toFixed(3);
+
+			return number + 'mil'
+		}
+
+		function coordToMM(coord) {
+			var number = 0.0254 * coord / 10000;
+			
+			if (number != number.toFixed(4))
+				number = number.toFixed(4);
+			
+			return number + 'mm'
+		}
+	
+		function convertCoord(coordNode, units) {
+			for (var i = 0; i < coordNode.childNodes.length; i++) {
+				coordNode.removeChild(coordNode.childNodes[i]);
+			}
+
+			var coord = coordNode.getAttribute('value');
+			if (coord != null) {
+				if (units == 'mm') {
+					textNode = document.createTextNode(coordToMM(coord));
+					coordNode.appendChild(textNode);
+				} else if (units == 'mil') {
+					textNode = document.createTextNode(coordToMils(coord));		
+					coordNode.appendChild(textNode);	
+				}
+			}
+		}
+	
+		function convertUnits(unitNode, units) {
+			for (var i = 0; i < unitNode.childNodes.length; i++) {
+				unitNode.removeChild(unitNode.childNodes[i]);		
+			}
+		
+			textNode = document.createTextNode(units); 
+			unitNode.appendChild(textNode);
+		}
+	
+		function changeUnits(radio_input, units) {
+			if (radio_input.checked) {
+			
+				var elements = document.getElementsByName('coordinate');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertCoord(elements[i], units);
+					}
+				}
+	
+				var elements = document.getElementsByName('units');
+				if (elements) {
+					for (var i = 0; i < elements.length; i++) {
+						convertUnits(elements[i], units);
+					}
+				}
+			}
+		}
+	</script><title>Design Rule Verification Report</title>
+</head>
+<body onload=""><img ALT="Altium" src="
+			file://C:\Users\Public\Documents\Altium\AD21\Templates\AD_logo.png
+		"><h1>Design Rule Verification Report</h1>
+<table class="header_holder">
+<td class="column1">
+<table class="front_matter">
+<tr class="front_matter">
+<td class="front_matter_column1">Date:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">23.12.2026</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">12:59:04</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Elapsed Time:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3">00:00:01</td>
+</tr>
+<tr class="front_matter">
+<td class="front_matter_column1">Filename:</td>
+<td class="front_matter_column2"></td>
+<td class="front_matter_column3"><a href="file:///C:\Nautibus\HSbus\STM28\STM28.PcbDoc" class="file"><acronym title="C:\Nautibus\HSbus\STM28\STM28.PcbDoc">C:\Nautibus\HSbus\STM28\STM28.PcbDoc</acronym></a></td>
+</tr>
+</table>
+</td>
+<td class="column2">
+<table class="DRC_summary_header">
+<tr>
+<td class="DRC_summary_header_col1">Warnings:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3">0</td></tr>
+<tr>
+<td class="DRC_summary_header_col1">Rule Violations:</td>
+<td class="DRC_summary_header_col2"></td>
+<td class="DRC_summary_header_col3" style="color : red">32</td></tr>
+</table>
+</td>
+</table><a name="IDSA1AECFNT2AIHI54H3ZLVG3TSH0FG225ALXKNUK0ALEBCUEGRJYE"><h2>Summary</h2></a><table>
+<tr>
+<th class="column1">Warnings</th>
+<th class="column2">Count</th>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">0</td>
+</tr>
+</table><br><table>
+<tr>
+<th class="column1">Rule Violations</th>
+<th class="column2">Count</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID45EJCJTQHSEFKOK0DSKPXDPANBTUGA24HLD5YHF3MD30ZJKASCJE">Clearance Constraint (Gap=0.254mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDUSIDTFGPWECDK35TL1UW4BYSENCLIN0CRVQSVDKJFYNVGRFXPJW">Short-Circuit Constraint (Allowed=No) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDORFBW2EHCOS2ERO5OEFEZQLGQC3THBWJNCOUTCH2HUUKRZAMXFVB">Un-Routed Net Constraint ( (All) )</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDLUUMLVR1H1LWJ3JRPTFRRYKBRNIGZQ004JDNZ2IPZ0ZG5MTQHZJF">Modified Polygon (Allow modified: No), (Allow shelved: No)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDN2QYY1FXLKOHIK4NZOMV1NKDEP02SGYY4NVGRYDPZRYOB2ES5Q2L">Width Constraint (Min=0.254mm) (Max=0.254mm) (Preferred=0.254mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDV1DG3Z4ATWE4BVMZTK1T32GWGKPKPPCS2XN0ARNJWKPMGGUGC0XE">Power Plane Connect Rule(Relief Connect )(Expansion=0.508mm) (Conductor Width=0.254mm) (Air Gap=0.254mm) (Entries=4) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID1JCC5ONVSVNCBBWHNWCEBW2JCGERQPC5EDNBBZKANPCLNSNEQIFB">Hole Size Constraint (Min=0.025mm) (Max=2.54mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID43GERNC3NF35HRR1CHSBHZL2KIHQRI33EQEMILGESDBOAOOAZWSL">Hole To Hole Clearance (Gap=0.254mm) (All),(All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#IDVMQ3U2EQHA45CJQ23TP310RJYLQDDJNJD5ECRUJ4EWUXSELIJTQO">Minimum Solder Mask Sliver (Gap=0.1mm) (All),(All)</a></td>
+<td class="column2">2</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#ID0O3IO2OAE13IGH1OTRZRJLU4TF0ENP5MRYLN30DVBAP1WUBGE5PE">Silk To Solder Mask (Clearance=0.1mm) (IsPad),(All)</a></td>
+<td class="column2">25</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID1Y1BLGLKZ3HEK1JOTMJGLMVBQBVVCFQT4SOQENNXXEMK0JBXU2SJ">Silk to Silk (Clearance=0.15mm) (All),(All)</a></td>
+<td class="column2">5</td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="#IDX24VQYVJVSWHIUXG1WOSRVICZGUFJ4JDKRTP55PNMYSVJCRJ251">Net Antennae (Tolerance=0mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="#ID2ATCN5YIR324GLRWXEGAAHAVMGSTK5L0OYOC1NC0BYHICLTL4L4L">Height Constraint (Min=0mm) (Max=25.4mm) (Prefered=12.7mm) (All)</a></td>
+<td class="column2">0</td>
+</tr>
+<tr>
+<td style="font-weight : bold; text-align : right" class="column1">Total</td>
+<td style="font-weight : bold" class="column2">32</td>
+</tr>
+</table><br><a name="IDVMQ3U2EQHA45CJQ23TP310RJYLQDDJNJD5ECRUJ4EWUXSELIJTQO"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Minimum Solder Mask Sliver (Gap=0.1mm) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4591.136mil|Location2.X=4598.329mil|Location1.Y=3150.65mil|Location2.Y=3157.447mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4591.136mil|Location2.X=4598.329mil|Location1.Y=3150.65mil|Location2.Y=3157.447mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (0.048mm &lt; 0.1mm) Between Pad P2-2(30.48mm,15.24mm) on Multi-Layer And Via (31.369mm,16.764mm) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.048mm] / [Bottom Solder] Mask Sliver [0.048mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3998.406mil|Location2.X=4003.593mil|Location1.Y=2898.022mil|Location2.Y=2903.209mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3998.406mil|Location2.X=4003.593mil|Location1.Y=2898.022mil|Location2.Y=2903.209mil|Absolute=True">Minimum Solder Mask Sliver Constraint: (0.062mm &lt; 0.1mm) Between Via (15.138mm,9.576mm) from Top Layer to Bottom Layer And Via (16.662mm,9.759mm) from Top Layer to Bottom Layer [Top Solder] Mask Sliver [0.062mm] / [Bottom Solder] Mask Sliver [0.062mm]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="ID0O3IO2OAE13IGH1OTRZRJLU4TF0ENP5MRYLN30DVBAP1WUBGE5PE"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk To Solder Mask (Clearance=0.1mm) (IsPad),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4421.746mil|Location2.X=4425.371mil|Location1.Y=2734.729mil|Location2.Y=2738.354mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4421.746mil|Location2.X=4425.371mil|Location1.Y=2734.729mil|Location2.Y=2738.354mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad C1-1(26.8mm,4.6mm) on Bottom Layer And Text "C1" (26.134mm,6.5mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4408.627mil|Location2.X=4412.252mil|Location1.Y=2774.087mil|Location2.Y=2777.711mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4408.627mil|Location2.X=4412.252mil|Location1.Y=2774.087mil|Location2.Y=2777.711mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad C1-2(26.8mm,7.4mm) on Bottom Layer And Text "C1" (26.134mm,6.5mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4693.393mil|Location2.X=4697.018mil|Location1.Y=2844.953mil|Location2.Y=2848.578mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4693.393mil|Location2.X=4697.018mil|Location1.Y=2844.953mil|Location2.Y=2848.578mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad C2-1(33.2mm,9.2mm) on Bottom Layer And Text "C2" (34.033mm,7.3mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4706.512mil|Location2.X=4710.137mil|Location1.Y=2805.596mil|Location2.Y=2809.22mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4706.512mil|Location2.X=4710.137mil|Location1.Y=2805.596mil|Location2.Y=2809.22mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad C2-2(33.2mm,6.4mm) on Bottom Layer And Text "C2" (34.033mm,7.3mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3665.579mil|Location2.X=3670.766mil|Location1.Y=2718.728mil|Location2.Y=2723.915mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3665.579mil|Location2.X=3670.766mil|Location1.Y=2718.728mil|Location2.Y=2723.915mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.093mm &lt; 0.1mm) Between Pad C3-1(6.6mm,5.8mm) on Bottom Layer And Text "C3" (7.62mm,4.947mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.093mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3711.77mil|Location2.X=3715.394mil|Location1.Y=2733.41mil|Location2.Y=2737.035mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3711.77mil|Location2.X=3715.394mil|Location1.Y=2733.41mil|Location2.Y=2737.035mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad C3-2(9.4mm,5.8mm) on Bottom Layer And Text "C3" (7.62mm,4.947mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3756.125mil|Location2.X=3761.312mil|Location1.Y=2881.445mil|Location2.Y=2886.632mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3756.125mil|Location2.X=3761.312mil|Location1.Y=2881.445mil|Location2.Y=2886.632mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.093mm &lt; 0.1mm) Between Pad C4-1(9.2mm,8.4mm) on Bottom Layer And Text "C4" (9.913mm,9.42mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.093mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3743.005mil|Location2.X=3746.63mil|Location1.Y=2927.636mil|Location2.Y=2931.26mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3743.005mil|Location2.X=3746.63mil|Location1.Y=2927.636mil|Location2.Y=2931.26mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad C4-2(9.2mm,11.2mm) on Bottom Layer And Text "C4" (9.913mm,9.42mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3985.542mil|Location2.X=3992.566mil|Location1.Y=3041.894mil|Location2.Y=3048.848mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3985.542mil|Location2.X=3992.566mil|Location1.Y=3041.894mil|Location2.Y=3048.848mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.038mm &lt; 0.1mm) Between Pad IC1-24(15.575mm,12.985mm) on Bottom Layer And Text "P2" (17.343mm,13.47mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.038mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3606.792mil|Location2.X=3610.417mil|Location1.Y=2876.462mil|Location2.Y=2880.086mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3606.792mil|Location2.X=3610.417mil|Location1.Y=2876.462mil|Location2.Y=2880.086mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad L1-2(6.6mm,8.4mm) on Bottom Layer And Text "L1" (5.934mm,10.1mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3472.407mil|Location2.X=3477.593mil|Location1.Y=2554.815mil|Location2.Y=2560.002mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3472.407mil|Location2.X=3477.593mil|Location1.Y=2554.815mil|Location2.Y=2560.002mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.1mm &lt; 0.1mm) Between Pad P1-2(2.54mm,0mm) on Multi-Layer And Track (0.9mm,1.1mm)(2.8mm,1.1mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0.1mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3996.949mil|Location2.X=4000.574mil|Location1.Y=2548.509mil|Location2.Y=2552.134mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3996.949mil|Location2.X=4000.574mil|Location1.Y=2548.509mil|Location2.Y=2552.134mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad P1-7(15.24mm,0mm) on Multi-Layer And Text "P1" (17.176mm,0.77mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4049.426mil|Location2.X=4053.05mil|Location1.Y=2548.509mil|Location2.Y=2552.134mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4049.426mil|Location2.X=4053.05mil|Location1.Y=2548.509mil|Location2.Y=2552.134mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad P1-8(17.78mm,0mm) on Multi-Layer And Text "P1" (17.176mm,0.77mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4055.985mil|Location2.X=4059.61mil|Location1.Y=3085.786mil|Location2.Y=3089.41mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4055.985mil|Location2.X=4059.61mil|Location1.Y=3085.786mil|Location2.Y=3089.41mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad P2-7(17.78mm,15.24mm) on Multi-Layer And Text "P2" (17.343mm,13.47mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3994.55mil|Location2.X=3998.174mil|Location1.Y=3085.467mil|Location2.Y=3089.091mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3994.55mil|Location2.X=3998.174mil|Location1.Y=3085.467mil|Location2.Y=3089.091mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad P2-8(15.24mm,15.24mm) on Multi-Layer And Text "P2" (17.343mm,13.47mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3404.682mil|Location2.X=3408.306mil|Location1.Y=2589.587mil|Location2.Y=2593.211mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3404.682mil|Location2.X=3408.306mil|Location1.Y=2589.587mil|Location2.Y=2593.211mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad R1-2(1.6mm,2.4mm) on Bottom Layer And Text "R1" (-0.13mm,1.814mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4601.534mil|Location2.X=4605.158mil|Location1.Y=3023.427mil|Location2.Y=3027.051mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4601.534mil|Location2.X=4605.158mil|Location1.Y=3023.427mil|Location2.Y=3027.051mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad R2-2(30.4mm,12mm) on Bottom Layer And Text "R2" (32.1mm,12.833mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4644.835mil|Location2.X=4648.459mil|Location1.Y=2684.844mil|Location2.Y=2688.468mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4644.835mil|Location2.X=4648.459mil|Location1.Y=2684.844mil|Location2.Y=2688.468mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad R3-1(33.2mm,3.6mm) on Bottom Layer And Text "R3" (32.3mm,4.233mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4605.477mil|Location2.X=4609.102mil|Location1.Y=2684.844mil|Location2.Y=2688.468mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4605.477mil|Location2.X=4609.102mil|Location1.Y=2684.844mil|Location2.Y=2688.468mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad R3-2(30.4mm,3.6mm) on Bottom Layer And Text "R3" (32.3mm,4.233mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4534.297mil|Location2.X=4537.922mil|Location1.Y=2844.633mil|Location2.Y=2848.257mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4534.297mil|Location2.X=4537.922mil|Location1.Y=2844.633mil|Location2.Y=2848.257mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad R4-1(30.2mm,9.2mm) on Bottom Layer And Text "R4" (29.492mm,8.292mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4534.297mil|Location2.X=4537.922mil|Location1.Y=2805.275mil|Location2.Y=2808.9mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4534.297mil|Location2.X=4537.922mil|Location1.Y=2805.275mil|Location2.Y=2808.9mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad R4-2(30.2mm,6.4mm) on Bottom Layer And Text "R4" (29.492mm,8.292mm) on Bottom Overlay [Bottom Overlay] to [Bottom Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3504.92mil|Location2.X=3508.544mil|Location1.Y=2965.179mil|Location2.Y=2968.804mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3504.92mil|Location2.X=3508.544mil|Location1.Y=2965.179mil|Location2.Y=2968.804mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad ST1-1(3.8mm,11.6mm) on Multi-Layer And Text "PA8" (3.346mm,10.054mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3548.244mil|Location2.X=3551.868mil|Location1.Y=2951.258mil|Location2.Y=2954.882mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3548.244mil|Location2.X=3551.868mil|Location1.Y=2951.258mil|Location2.Y=2954.882mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad ST1-1(3.8mm,11.6mm) on Multi-Layer And Text "Tx1" (5.746mm,10.454mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3503.344mil|Location2.X=3506.969mil|Location1.Y=2914.014mil|Location2.Y=2917.639mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3503.344mil|Location2.X=3506.969mil|Location1.Y=2914.014mil|Location2.Y=2917.639mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (Collision &lt; 0.1mm) Between Pad ST1-2(3.8mm,9.6mm) on Multi-Layer And Text "PA8" (3.346mm,10.054mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3542.192mil|Location2.X=3549.03mil|Location1.Y=2722.841mil|Location2.Y=2729.985mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3542.192mil|Location2.X=3549.03mil|Location1.Y=2722.841mil|Location2.Y=2729.985mil|Absolute=True">Silk To Solder Mask Clearance Constraint: (0.078mm &lt; 0.1mm) Between Pad ST1-4(3.8mm,5.6mm) on Multi-Layer And Text "PA7" (5.746mm,1.654mm) on Top Overlay [Top Overlay] to [Top Solder] clearance [0.078mm]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br><a name="ID1Y1BLGLKZ3HEK1JOTMJGLMVBQBVVCFQT4SOQENNXXEMK0JBXU2SJ"><table>
+<tr>
+<th style="text-align : left" colspan="1" class="rule">Silk to Silk (Clearance=0.15mm) (All),(All)</th>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3421.814mil|Location2.X=3428.969mil|Location1.Y=2839.262mil|Location2.Y=2846.418mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3421.814mil|Location2.X=3428.969mil|Location1.Y=2839.262mil|Location2.Y=2846.418mil|Absolute=True">Silk To Silk Clearance Constraint: (0.04mm &lt; 0.15mm) Between Text "LED1" (-1.533mm,8.2mm) on Top Overlay And Track (1.4mm,5.8mm)(1.4mm,11.2mm) on Top Overlay Silk Text to Silk Clearance [0.04mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3305.282mil|Location2.X=3312.438mil|Location1.Y=2870.748mil|Location2.Y=2877.903mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3305.282mil|Location2.X=3312.438mil|Location1.Y=2870.748mil|Location2.Y=2877.903mil|Absolute=True">Silk To Silk Clearance Constraint: (0.04mm &lt; 0.15mm) Between Text "LED1" (-1.533mm,8.2mm) on Top Overlay And Track (-1.8mm,6.2mm)(-1.8mm,11.2mm) on Top Overlay Silk Text to Silk Clearance [0.04mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3398.376mil|Location2.X=3403.313mil|Location1.Y=3050.995mil|Location2.Y=3055.932mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=3398.376mil|Location2.X=3403.313mil|Location1.Y=3050.995mil|Location2.Y=3055.932mil|Absolute=True">Silk To Silk Clearance Constraint: (Collision &lt; 0.15mm) Between Text "ST1" (1.156mm,12.37mm) on Bottom Overlay And Track (-2.45mm,13.55mm)(5.15mm,13.55mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_even" onmouseover="className = 'onmouseover_even'" onmouseout="className = 'onmouseout_even'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4351.744mil|Location2.X=4358.899mil|Location1.Y=3029.088mil|Location2.Y=3036.244mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4351.744mil|Location2.X=4358.899mil|Location1.Y=3029.088mil|Location2.Y=3036.244mil|Absolute=True">Silk To Silk Clearance Constraint: (0.057mm &lt; 0.15mm) Between Text "T1" (24.9mm,11.534mm) on Bottom Overlay And Track (24.8mm,13.15mm)(28.8mm,13.15mm) on Bottom Overlay Silk Text to Silk Clearance [0.057mm]</acronym></a><br></td>
+</tr>
+<tr class="onmouseout_odd" onmouseover="className = 'onmouseover_odd'" onmouseout="className = 'onmouseout_odd'">
+<td class="column1"><a href="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4348.909mil|Location2.X=4353.846mil|Location1.Y=2984.727mil|Location2.Y=2989.664mil|Absolute=True" class="callback"><acronym title="dxpprocess://PCB:Zoom?document=C:\Nautibus\HSbus\STM28\STM28.PcbDoc;viewname=PCBEditor;Action=AREA_DYNAMICZOOM|Location1.X=4348.909mil|Location2.X=4353.846mil|Location1.Y=2984.727mil|Location2.Y=2989.664mil|Absolute=True">Silk To Silk Clearance Constraint: (Collision &lt; 0.15mm) Between Text "T1" (24.9mm,11.534mm) on Bottom Overlay And Track (24.8mm,8.85mm)(24.8mm,13.15mm) on Bottom Overlay Silk Text to Silk Clearance [0mm]</acronym></a><br></td>
+</tr>
+</table></a><hr color="#EEEEEE"><a href="#top" style="font-size: 0.9em">Back to top</a><br><br></body>
+</html>

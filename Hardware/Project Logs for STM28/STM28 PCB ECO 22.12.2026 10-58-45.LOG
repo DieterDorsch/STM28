@@ -1,0 +1,190 @@
+Added Component: Designator=C1(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = "X7R-G1206 100N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Reichelt"; VariantName = "[No Variations]"
+Added Component: Designator=C2(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = "X7R-G1206 100N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Reichelt"; VariantName = "[No Variations]"
+Added Component: Designator=C3(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = "X7R-G1206 100N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Reichelt"; VariantName = "[No Variations]"
+Added Component: Designator=C4(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = "X7R-G1206 100N"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Reichelt"; VariantName = "[No Variations]"
+Added Component: Designator=IC1(LQFP32)
+Add component (AddParameter): Name = "BestellNr"; Value = "1"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hersteller"; Value = "ST"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Reichelt"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "STM32G441KBT"; VariantName = "[No Variations]"
+Added Component: Designator=L1(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = "BLM31AJ 601"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hersteller"; Value = "Würth"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Reichelt"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Preis"; Value = "0,15"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "BLM31AJ 601"; VariantName = "[No Variations]"
+Added Component: Designator=LED1(PLCC2)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = "LS T67K"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hersteller"; Value = "Osram"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Reichelt"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Preis"; Value = "0,13"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "LS T67K"; VariantName = "[No Variations]"
+Added Component: Designator=P1(SL2.54-1-4)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P2(SL2.54-1-4)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P3(SL2.54-1-10)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=P4(SL2.54-1-10)
+Add component (AddParameter): Name = "LatestRevisionDate"; Value = "17-Jul-2002"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "LatestRevisionNote"; Value = "Re-released for DXP Platform."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Limited"; VariantName = "[No Variations]"
+Added Component: Designator=R1(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hersteller"; Value = "Vitrohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Bürklin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "502-0"; VariantName = "[No Variations]"
+Added Component: Designator=R2(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hersteller"; Value = "Vitrohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Bürklin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "502-0"; VariantName = "[No Variations]"
+Added Component: Designator=R3(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hersteller"; Value = "Vitrohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Bürklin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "502-0"; VariantName = "[No Variations]"
+Added Component: Designator=ST1(S4BPHKSLFSN)
+Add component (AddParameter): Name = "BestellNr"; Value = "9492445"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hersteller"; Value = "JST"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Farnell"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Preis"; Value = "0,16"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "B 5B-PH-K-S"; VariantName = "[No Variations]"
+Added Component: Designator=T1(SO-G3)
+Add component (AddParameter): Name = "Class"; Value = "Discrete"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revised"; Value = "11-July-2000: SIM Model Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SubClass"; Value = "BJT - Low Power"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=CanRx Pin=IC1-21
+Added Pin To Net: NetName=CanRx Pin=P4-1
+Added Net: Name=CanRx
+Added Pin To Net: NetName=CanTx Pin=IC1-22
+Added Pin To Net: NetName=CanTx Pin=P4-2
+Added Net: Name=CanTx
+Added Pin To Net: NetName=GND Pin=C1-2
+Added Pin To Net: NetName=GND Pin=C2-1
+Added Pin To Net: NetName=GND Pin=C3-1
+Added Pin To Net: NetName=GND Pin=C4-1
+Added Pin To Net: NetName=GND Pin=IC1-14
+Added Pin To Net: NetName=GND Pin=IC1-16
+Added Pin To Net: NetName=GND Pin=IC1-32
+Added Pin To Net: NetName=GND Pin=P2-1
+Added Pin To Net: NetName=GND Pin=P4-10
+Added Pin To Net: NetName=GND Pin=R2-1
+Added Pin To Net: NetName=GND Pin=ST1-4
+Added Pin To Net: NetName=GND Pin=T1-3
+Added Net: Name=GND
+Added Pin To Net: NetName=I2Cclk Pin=IC1-25
+Added Pin To Net: NetName=I2Cclk Pin=P4-3
+Added Net: Name=I2Cclk
+Added Pin To Net: NetName=I2Cdata Pin=IC1-30
+Added Pin To Net: NetName=I2Cdata Pin=P4-8
+Added Net: Name=I2Cdata
+Added Pin To Net: NetName=NetC3_2 Pin=C3-2
+Added Pin To Net: NetName=NetC3_2 Pin=IC1-15
+Added Pin To Net: NetName=NetC3_2 Pin=L1-2
+Added Net: Name=NetC3_2
+Added Pin To Net: NetName=NetIC1_23 Pin=IC1-23
+Added Pin To Net: NetName=NetIC1_23 Pin=ST1-2
+Added Net: Name=NetIC1_23
+Added Pin To Net: NetName=NetIC1_24 Pin=IC1-24
+Added Pin To Net: NetName=NetIC1_24 Pin=ST1-1
+Added Net: Name=NetIC1_24
+Added Pin To Net: NetName=NetIC1_31 Pin=IC1-31
+Added Pin To Net: NetName=NetIC1_31 Pin=R2-2
+Added Pin To Net: NetName=NetIC1_31 Pin=T1-1
+Added Net: Name=NetIC1_31
+Added Pin To Net: NetName=NetLED1_K Pin=LED1-K
+Added Pin To Net: NetName=NetLED1_K Pin=R1-1
+Added Net: Name=NetLED1_K
+Added Pin To Net: NetName=NetP4_9 Pin=P4-9
+Added Pin To Net: NetName=NetP4_9 Pin=R1-2
+Added Pin To Net: NetName=NetP4_9 Pin=T1-2
+Added Net: Name=NetP4_9
+Added Pin To Net: NetName=PA0 Pin=IC1-5
+Added Pin To Net: NetName=PA0 Pin=P3-5
+Added Net: Name=PA0
+Added Pin To Net: NetName=PA1 Pin=IC1-6
+Added Pin To Net: NetName=PA1 Pin=P3-6
+Added Net: Name=PA1
+Added Pin To Net: NetName=PA2 Pin=IC1-7
+Added Pin To Net: NetName=PA2 Pin=P3-7
+Added Net: Name=PA2
+Added Pin To Net: NetName=PA3 Pin=IC1-8
+Added Pin To Net: NetName=PA3 Pin=P3-8
+Added Net: Name=PA3
+Added Pin To Net: NetName=PA4 Pin=IC1-9
+Added Pin To Net: NetName=PA4 Pin=P3-9
+Added Net: Name=PA4
+Added Pin To Net: NetName=PA5 Pin=IC1-10
+Added Pin To Net: NetName=PA5 Pin=P3-10
+Added Net: Name=PA5
+Added Pin To Net: NetName=PA6 Pin=IC1-11
+Added Pin To Net: NetName=PA6 Pin=P1-1
+Added Net: Name=PA6
+Added Pin To Net: NetName=PA7 Pin=IC1-12
+Added Pin To Net: NetName=PA7 Pin=P1-2
+Added Net: Name=PA7
+Added Pin To Net: NetName=PA8 Pin=IC1-18
+Added Pin To Net: NetName=PA8 Pin=P1-3
+Added Pin To Net: NetName=PA8 Pin=P2-2
+Added Net: Name=PA8
+Added Pin To Net: NetName=PB0 Pin=IC1-13
+Added Pin To Net: NetName=PB0 Pin=P1-4
+Added Net: Name=PB0
+Added Pin To Net: NetName=PB5 Pin=IC1-28
+Added Pin To Net: NetName=PB5 Pin=P4-6
+Added Net: Name=PB5
+Added Pin To Net: NetName=PB6 Pin=IC1-29
+Added Pin To Net: NetName=PB6 Pin=P4-7
+Added Net: Name=PB6
+Added Pin To Net: NetName=PF0 Pin=IC1-2
+Added Pin To Net: NetName=PF0 Pin=P3-2
+Added Net: Name=PF0
+Added Pin To Net: NetName=PF1 Pin=IC1-3
+Added Pin To Net: NetName=PF1 Pin=P3-3
+Added Net: Name=PF1
+Added Pin To Net: NetName=RST Pin=C2-2
+Added Pin To Net: NetName=RST Pin=IC1-4
+Added Pin To Net: NetName=RST Pin=P3-4
+Added Pin To Net: NetName=RST Pin=R3-1
+Added Pin To Net: NetName=RST Pin=ST1-3
+Added Net: Name=RST
+Added Pin To Net: NetName=Rx1 Pin=IC1-20
+Added Pin To Net: NetName=Rx1 Pin=P2-4
+Added Net: Name=Rx1
+Added Pin To Net: NetName=Rx2 Pin=IC1-27
+Added Pin To Net: NetName=Rx2 Pin=P4-5
+Added Net: Name=Rx2
+Added Pin To Net: NetName=Tx1 Pin=IC1-19
+Added Pin To Net: NetName=Tx1 Pin=P2-3
+Added Net: Name=Tx1
+Added Pin To Net: NetName=Tx2 Pin=IC1-26
+Added Pin To Net: NetName=Tx2 Pin=P4-4
+Added Net: Name=Tx2
+Added Pin To Net: NetName=VCC Pin=C1-1
+Added Pin To Net: NetName=VCC Pin=C4-2
+Added Pin To Net: NetName=VCC Pin=IC1-1
+Added Pin To Net: NetName=VCC Pin=IC1-17
+Added Pin To Net: NetName=VCC Pin=L1-1
+Added Pin To Net: NetName=VCC Pin=LED1-A
+Added Pin To Net: NetName=VCC Pin=P3-1
+Added Pin To Net: NetName=VCC Pin=R3-2
+Added Net: Name=VCC
+Added Class: Name=Sheet1

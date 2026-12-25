@@ -1,0 +1,83 @@
+Removed Pin From Net: NetName=RST Pin=C2-2
+Removed Pin From Net: NetName=PA6 Pin=P1-1
+Removed Pin From Net: NetName=PA7 Pin=P1-2
+Removed Pin From Net: NetName=PA8 Pin=P1-3
+Removed Pin From Net: NetName=PB0 Pin=P1-4
+Removed Pin From Net: NetName=VCC Pin=P3-1
+Removed Pin From Net: NetName=PF0 Pin=P3-2
+Removed Pin From Net: NetName=PF1 Pin=P3-3
+Removed Pin From Net: NetName=RST Pin=P3-4
+Removed Pin From Net: NetName=PA0 Pin=P3-5
+Removed Pin From Net: NetName=PA1 Pin=P3-6
+Removed Pin From Net: NetName=PA2 Pin=P3-7
+Removed Pin From Net: NetName=PA3 Pin=P3-8
+Removed Pin From Net: NetName=PA4 Pin=P3-9
+Removed Pin From Net: NetName=PA5 Pin=P3-10
+Removed Pin From Net: NetName=CanRx Pin=P4-1
+Removed Pin From Net: NetName=CanTx Pin=P4-2
+Removed Pin From Net: NetName=I2Cclk Pin=P4-3
+Removed Pin From Net: NetName=Tx2 Pin=P4-4
+Removed Pin From Net: NetName=Rx2 Pin=P4-5
+Removed Pin From Net: NetName=PB5 Pin=P4-6
+Removed Pin From Net: NetName=PB6 Pin=P4-7
+Removed Pin From Net: NetName=I2Cdata Pin=P4-8
+Removed Pin From Net: NetName=GND Pin=P4-10
+Removed Pin From Net: NetName=RST Pin=R3-1
+Removed Pin From Net: NetName=RST Pin=ST1-3
+Removed Pin From Net: NetName=GND Pin=ST1-4
+Removed Member From Class: ClassName=Sheet1 Member=P3
+Removed Member From Class: ClassName=Sheet1 Member=P4
+Change Component Footprint: Designator=ST1 Old Footprint=S4BPHKSLFSN New Footprint=SL2_5_L
+Change Component Footprint: Designator=P1 Old Footprint=SL2.54-1-4 New Footprint=SL2.54-IC-14
+Change Component Footprint: Designator=P2 Old Footprint=SL2.54-1-4 New Footprint=SL2.54-IC-14
+Change Component Comment : Designator=P1 Old Comment=Header 4 New Comment=IC-Pinleiste 14pol
+Change Component Comment : Designator=P2 Old Comment=Header 4 New Comment=IC-Pinleiste 14pol
+Change Component Comment : Designator=ST1 Old Comment=SL2_4S New Comment=SL2_5
+Added Component: Designator=R4(C3216-1206)
+Add component (AddParameter): Name = "Bestell_Nr"; Value = ""; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Hersteller"; Value = "Vitrohm"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Lieferant"; Value = "Bürklin"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Type"; Value = "502-0"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=VCC Pin=P1-1
+Added Pin To Net: NetName=PF0 Pin=P1-2
+Added Pin To Net: NetName=PF1 Pin=P1-3
+Added Pin To Net: NetName=RST Pin=P1-4
+Added Pin To Net: NetName=PA0 Pin=P1-5
+Added Pin To Net: NetName=PA1 Pin=P1-6
+Added Pin To Net: NetName=PA2 Pin=P1-7
+Added Pin To Net: NetName=PA3 Pin=P1-8
+Added Pin To Net: NetName=PA4 Pin=P1-9
+Added Pin To Net: NetName=PA5 Pin=P1-10
+Added Pin To Net: NetName=PA6 Pin=P1-11
+Added Pin To Net: NetName=PA7 Pin=P1-12
+Added Pin To Net: NetName=PA8 Pin=P1-13
+Added Pin To Net: NetName=PB0 Pin=P1-14
+Added Pin To Net: NetName=CanRx Pin=P2-5
+Added Pin To Net: NetName=CanTx Pin=P2-6
+Added Pin To Net: NetName=I2Cclk Pin=P2-7
+Added Pin To Net: NetName=Tx2 Pin=P2-8
+Added Pin To Net: NetName=Rx2 Pin=P2-9
+Added Pin To Net: NetName=PB5 Pin=P2-10
+Added Pin To Net: NetName=PB6 Pin=P2-11
+Added Pin To Net: NetName=I2Cdata Pin=P2-12
+Added Pin To Net: NetName=RST Pin=R4-2
+Added Pin To Net: NetName=VCC Pin=ST1-1
+Added Pin To Net: NetName=GND Pin=ST1-3
+Added Pin To Net: NetName=RST Pin=ST1-5
+Added Pin To Net: NetName=NetC2_2 Pin=C2-2
+Added Pin To Net: NetName=NetC2_2 Pin=R3-1
+Added Pin To Net: NetName=NetC2_2 Pin=R4-1
+Added Net: Name=NetC2_2
+Added Pin To Net: NetName=NetR1_2 Pin=R1-2
+Added Pin To Net: NetName=NetR1_2 Pin=T1-2
+Added Net: Name=NetR1_2
+Added Pin To Net: NetName=SWC Pin=IC1-24
+Added Pin To Net: NetName=SWC Pin=P2-13
+Added Pin To Net: NetName=SWC Pin=ST1-4
+Added Net: Name=SWC
+Added Pin To Net: NetName=SWD Pin=IC1-23
+Added Pin To Net: NetName=SWD Pin=P2-14
+Added Pin To Net: NetName=SWD Pin=ST1-2
+Added Net: Name=SWD
+Added Member To Class: ClassName=Sheet1 Member=Component R4 220r
+Added Room: Name=Sheet1

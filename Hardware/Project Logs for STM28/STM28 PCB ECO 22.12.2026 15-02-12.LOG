@@ -1,0 +1,15 @@
+Removed Pin From Net: NetName=VCC Pin=P1-1
+Removed Pin From Net: NetName=GND Pin=P2-1
+Removed Pin From Net: NetName=VCC Pin=ST1-1
+Removed Pin From Net: NetName=SWD Pin=ST1-2
+Removed Pin From Net: NetName=GND Pin=ST1-3
+Removed Pin From Net: NetName=SWC Pin=ST1-4
+Removed Pin From Net: NetName=RST Pin=ST1-5
+Change Component Footprint: Designator=ST1 Old Footprint=SL2_5_L New Footprint=S4BPHKSLFSN
+Change Component Comment : Designator=ST1 Old Comment=SL2_5 New Comment=SL2_4S
+Added Pin To Net: NetName=GND Pin=P1-1
+Added Pin To Net: NetName=VCC Pin=P2-1
+Added Pin To Net: NetName=SWD Pin=ST1-1
+Added Pin To Net: NetName=SWC Pin=ST1-2
+Added Pin To Net: NetName=RST Pin=ST1-3
+Added Pin To Net: NetName=GND Pin=ST1-4

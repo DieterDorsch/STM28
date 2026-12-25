@@ -1,0 +1,11 @@
+Added Component: Designator=T1(SO-G3)
+Add component (AddParameter): Name = "Class"; Value = "Discrete"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Manufacturer"; Value = "Generic Components"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Published"; Value = "08/06/2000"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Publisher"; Value = "Altium Hobart Technology Centre"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Revised"; Value = "11-July-2000: SIM Model Added."; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SubClass"; Value = "BJT - Low Power"; VariantName = "[No Variations]"
+Added Pin To Net: NetName=NetIC1_31 Pin=T1-1
+Added Pin To Net: NetName=NetR1_2 Pin=T1-2
+Added Pin To Net: NetName=GND Pin=T1-3
+Added Member To Class: ClassName=Sheet1 Member=Component T1 T BC807
